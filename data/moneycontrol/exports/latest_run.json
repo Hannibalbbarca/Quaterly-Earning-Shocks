@@ -1,7 +1,7 @@
 {
-  "run_id": "adf5dbee1f2d4c51a0d7d5e8cc7c00bc",
+  "run_id": "ffefcab814d34d2c8a509e4634b92270",
   "scope": "current_nifty500",
-  "started_at_utc": "2026-11-28T11:25:17.117644+00:00",
+  "started_at_utc": "2026-11-29T11:35:15.200000+00:00",
   "status": "partial",
   "feeds": [
     {
@@ -244,6 +244,6 @@
     "companies_with_nonmissing_estimate": 313,
     "companies_without_data_this_run": 188
   },
-  "finished_at_utc": "2026-11-28T11:32:44.408917+00:00",
+  "finished_at_utc": "2026-11-29T11:42:48.437233+00:00",
   "stored_metric_observations": 939
 }
