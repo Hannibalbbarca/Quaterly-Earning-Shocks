@@ -68,28 +68,28 @@
       "source_name": "Travel Food Services"
     },
     {
-      "company_id": "NBH",
-      "isin": "INE995S01015",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
-      "source_name": "Niva Bupa Health Insurance Company"
-    },
-    {
       "company_id": "DCM02",
       "isin": "INE499A01024",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
       "source_name": "DCM Shriram"
     },
     {
-      "company_id": "BFI01",
-      "isin": "INE00E101023",
+      "company_id": "NBH",
+      "isin": "INE995S01015",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
-      "source_name": "Bikaji Foods International"
+      "source_name": "Niva Bupa Health Insurance Company"
     },
     {
       "company_id": "SP",
       "isin": "INE663A01033",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
       "source_name": "Supreme Petrochem"
+    },
+    {
+      "company_id": "BFI01",
+      "isin": "INE00E101023",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
+      "source_name": "Bikaji Foods International"
     },
     {
       "company_id": "ICI",
@@ -170,7 +170,7 @@
       "source_name": "Latent View Analytics"
     }
   ],
-  "fetched_at": "2026-11-30T13:00:19.837780+00:00",
+  "fetched_at": "2026-12-01T20:31:57.932579+00:00",
   "identifiers": {
     "A06": {
       "company_name": "Atul Ltd.",

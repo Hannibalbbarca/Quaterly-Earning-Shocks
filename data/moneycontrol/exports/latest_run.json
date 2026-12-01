@@ -1,7 +1,7 @@
 {
-  "run_id": "d52f77371e49445e96b5c1b25c97cd94",
+  "run_id": "64ee221eac144d08ab1fd82fe831d461",
   "scope": "current_nifty500",
-  "started_at_utc": "2026-11-30T13:00:19.631261+00:00",
+  "started_at_utc": "2026-12-01T20:31:57.472638+00:00",
   "status": "partial",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "pages": 27,
       "source_cards": 550,
       "metrics_stored": 939,
-      "new_versions": 0,
+      "new_versions": 22,
       "excluded_out_of_scope": 711,
       "quarantined": 0,
       "companies_stored": 313
@@ -101,27 +101,27 @@
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
-      "company_id": "NBH",
-      "source_name": "Niva Bupa Health Insurance Company",
-      "isin": "INE995S01015",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
-    },
-    {
       "company_id": "DCM02",
       "source_name": "DCM Shriram",
       "isin": "INE499A01024",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
-      "company_id": "BFI01",
-      "source_name": "Bikaji Foods International",
-      "isin": "INE00E101023",
+      "company_id": "NBH",
+      "source_name": "Niva Bupa Health Insurance Company",
+      "isin": "INE995S01015",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
       "company_id": "SP",
       "source_name": "Supreme Petrochem",
       "isin": "INE663A01033",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
+    },
+    {
+      "company_id": "BFI01",
+      "source_name": "Bikaji Foods International",
+      "isin": "INE00E101023",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
@@ -244,6 +244,6 @@
     "companies_with_nonmissing_estimate": 313,
     "companies_without_data_this_run": 188
   },
-  "finished_at_utc": "2026-11-30T13:07:56.902794+00:00",
+  "finished_at_utc": "2026-12-01T20:39:30.819620+00:00",
   "stored_metric_observations": 939
 }
