@@ -1,7 +1,7 @@
 {
-  "run_id": "64ee221eac144d08ab1fd82fe831d461",
+  "run_id": "9d9f9c4f0ce44aada2c11f05892c1ee8",
   "scope": "current_nifty500",
-  "started_at_utc": "2026-12-01T20:31:57.472638+00:00",
+  "started_at_utc": "2026-12-03T01:41:38.963098+00:00",
   "status": "partial",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "pages": 27,
       "source_cards": 550,
       "metrics_stored": 939,
-      "new_versions": 22,
+      "new_versions": 8,
       "excluded_out_of_scope": 711,
       "quarantined": 0,
       "companies_stored": 313
@@ -244,6 +244,6 @@
     "companies_with_nonmissing_estimate": 313,
     "companies_without_data_this_run": 188
   },
-  "finished_at_utc": "2026-12-01T20:39:30.819620+00:00",
+  "finished_at_utc": "2026-12-03T01:49:15.355274+00:00",
   "stored_metric_observations": 939
 }
