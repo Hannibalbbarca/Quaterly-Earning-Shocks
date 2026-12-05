@@ -170,7 +170,7 @@
       "source_name": "Latent View Analytics"
     }
   ],
-  "fetched_at": "2026-12-03T01:41:39.413241+00:00",
+  "fetched_at": "2026-12-05T11:33:09.839541+00:00",
   "identifiers": {
     "A06": {
       "company_name": "Atul Ltd.",
@@ -4879,13 +4879,6 @@
       "Symbol": "HEGAM"
     },
     {
-      "Company Name": "HEG Ltd.",
-      "ISIN Code": "INE0Y9J01020",
-      "Industry": "Capital Goods",
-      "Series": "BE",
-      "Symbol": "HEGRAPHITE"
-    },
-    {
       "Company Name": "HFCL Ltd.",
       "ISIN Code": "INE548A01028",
       "Industry": "Telecommunication",
@@ -6986,7 +6979,6 @@
     "CUPID",
     "EMBASSY",
     "FRACTAL",
-    "HEGRAPHITE",
     "INOXINDIA",
     "KIRLOSBROS",
     "KSB",
@@ -7008,11 +7000,9 @@
   "membership_basis": "CURRENT_CONSTITUENT_DOWNLOAD_NOT_HISTORICAL_MEMBERSHIP",
   "membership_effective_date": null,
   "nominal_member_count": 500,
-  "official_member_count": 501,
+  "official_member_count": 500,
   "schema_version": 3,
   "scope": "current_nifty500",
   "unresolved": [],
-  "warnings": [
-    "OFFICIAL_COMPONENT_COUNT_DIFFERS_FROM_INDEX_NAME"
-  ]
+  "warnings": []
 }
