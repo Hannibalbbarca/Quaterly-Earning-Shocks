@@ -1,19 +1,19 @@
 {
-  "run_id": "72e215a6b5ed4cf3b027e47ef799794c",
+  "run_id": "92f32e93b0c84a1abed82b7c6912daeb",
   "scope": "current_nifty500",
-  "started_at_utc": "2026-12-07T12:46:10.302405+00:00",
+  "started_at_utc": "2026-12-08T13:58:20.820195+00:00",
   "status": "partial",
   "feeds": [
     {
       "feed": "actual",
       "status": "success",
-      "pages": 23,
-      "source_cards": 480,
-      "metrics_stored": 810,
-      "new_versions": 91,
-      "excluded_out_of_scope": 630,
+      "pages": 27,
+      "source_cards": 550,
+      "metrics_stored": 939,
+      "new_versions": 0,
+      "excluded_out_of_scope": 711,
       "quarantined": 0,
-      "companies_stored": 270
+      "companies_stored": 313
     },
     {
       "feed": "high",
@@ -235,12 +235,12 @@
   ],
   "coverage": {
     "official_members_tracked": 500,
-    "companies_with_data_this_run": 270,
-    "companies_with_reported_comparison": 270,
+    "companies_with_data_this_run": 313,
+    "companies_with_reported_comparison": 313,
     "companies_with_upcoming_forecast": 0,
-    "companies_with_nonmissing_estimate": 270,
-    "companies_without_data_this_run": 230
+    "companies_with_nonmissing_estimate": 313,
+    "companies_without_data_this_run": 187
   },
-  "finished_at_utc": "2026-12-07T12:52:50.491258+00:00",
-  "stored_metric_observations": 810
+  "finished_at_utc": "2026-12-08T14:05:56.609686+00:00",
+  "stored_metric_observations": 939
 }
