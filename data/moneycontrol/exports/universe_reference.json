@@ -134,16 +134,16 @@
       "source_name": "Blue Jet Healthcare"
     },
     {
-      "company_id": "SFI05",
-      "isin": "INE806T01020",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
-      "source_name": "Sapphire Foods India"
-    },
-    {
       "company_id": "SS42",
       "isin": "INE269A01021",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
       "source_name": "Sonata Software"
+    },
+    {
+      "company_id": "SFI05",
+      "isin": "INE806T01020",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
+      "source_name": "Sapphire Foods India"
     },
     {
       "company_id": "NST01",
@@ -170,7 +170,7 @@
       "source_name": "Latent View Analytics"
     }
   ],
-  "fetched_at": "2026-12-08T13:58:21.180947+00:00",
+  "fetched_at": "2026-12-09T15:59:06.252549+00:00",
   "identifiers": {
     "A06": {
       "company_name": "Atul Ltd.",

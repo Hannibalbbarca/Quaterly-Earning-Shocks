@@ -1,7 +1,7 @@
 {
-  "run_id": "92f32e93b0c84a1abed82b7c6912daeb",
+  "run_id": "b6f8e002cee34fb09ed47a1703077aa5",
   "scope": "current_nifty500",
-  "started_at_utc": "2026-12-08T13:58:20.820195+00:00",
+  "started_at_utc": "2026-12-09T15:59:05.873948+00:00",
   "status": "partial",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "pages": 27,
       "source_cards": 550,
       "metrics_stored": 939,
-      "new_versions": 0,
+      "new_versions": 3,
       "excluded_out_of_scope": 711,
       "quarantined": 0,
       "companies_stored": 313
@@ -165,15 +165,15 @@
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
-      "company_id": "SFI05",
-      "source_name": "Sapphire Foods India",
-      "isin": "INE806T01020",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
-    },
-    {
       "company_id": "SS42",
       "source_name": "Sonata Software",
       "isin": "INE269A01021",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
+    },
+    {
+      "company_id": "SFI05",
+      "source_name": "Sapphire Foods India",
+      "isin": "INE806T01020",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
@@ -241,6 +241,6 @@
     "companies_with_nonmissing_estimate": 313,
     "companies_without_data_this_run": 187
   },
-  "finished_at_utc": "2026-12-08T14:05:56.609686+00:00",
+  "finished_at_utc": "2026-12-09T16:07:04.252450+00:00",
   "stored_metric_observations": 939
 }
