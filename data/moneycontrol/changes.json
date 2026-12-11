@@ -1,10 +1,10 @@
 {
-  "run_id": "bc5c6415f2ac4b0a9bb27393bdc84612",
-  "run_status": "error",
-  "collected_at_utc": "2026-12-10T17:47:17.020398+00:00",
+  "run_id": "48e55fbdf85b4effa31c76ca7208a583",
+  "run_status": "partial",
+  "collected_at_utc": "2026-12-11T19:03:51.517150+00:00",
   "new_metric_versions": 0,
   "revised_metric_versions": 0,
-  "unchanged_metric_versions": 0,
+  "unchanged_metric_versions": 939,
   "records": [],
   "note": "New means first observed by this collector. Revisions can include source metadata or classifications as well as changed values. Missing cards do not prove a company has not reported."
 }
