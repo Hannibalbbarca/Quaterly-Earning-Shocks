@@ -1,7 +1,7 @@
 {
-  "run_id": "dd2cac30556f4dbbba9b6f2102cc7343",
+  "run_id": "434f3bc5afa14403b63b6b694dfa0562",
   "scope": "current_nifty500",
-  "started_at_utc": "2026-12-13T17:04:36.958824+00:00",
+  "started_at_utc": "2026-12-14T18:38:07.443185+00:00",
   "status": "partial",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "pages": 27,
       "source_cards": 549,
       "metrics_stored": 939,
-      "new_versions": 3,
+      "new_versions": 0,
       "excluded_out_of_scope": 708,
       "quarantined": 0,
       "companies_stored": 313
@@ -69,15 +69,15 @@
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
-      "company_id": "P",
-      "source_name": "Pfizer",
-      "isin": "INE182A01018",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
-    },
-    {
       "company_id": "EL01",
       "source_name": "Eris Lifesciences",
       "isin": "INE406M01024",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
+    },
+    {
+      "company_id": "P",
+      "source_name": "Pfizer",
+      "isin": "INE182A01018",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
@@ -241,6 +241,6 @@
     "companies_with_nonmissing_estimate": 313,
     "companies_without_data_this_run": 187
   },
-  "finished_at_utc": "2026-12-13T17:12:01.002544+00:00",
+  "finished_at_utc": "2026-12-14T18:46:46.595360+00:00",
   "stored_metric_observations": 939
 }
