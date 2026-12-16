@@ -1,12 +1,12 @@
 {
-  "run_id": "78d217255f30491c9343820b3f878765",
+  "run_id": "8ce1a33921134850ba1e60d6a7580879",
   "scope": "current_nifty500",
-  "started_at_utc": "2026-12-15T22:42:55.882836+00:00",
+  "started_at_utc": "2026-12-16T13:59:05.534199+00:00",
   "status": "error",
   "feeds": [],
   "errors": [
-    "HTTP 400 from https://api.moneycontrol.com/mcapi/v1/earnings/get-earnings-data?indexId=7&page=5&startDate=2026-04-01&endDate=2027-03-31&sector=&limit=150&sortBy=marketcap&search="
+    "Official constituent download has changed its columns"
   ],
-  "finished_at_utc": "2026-12-15T22:43:10.877969+00:00",
+  "finished_at_utc": "2026-12-16T13:59:06.103304+00:00",
   "stored_metric_observations": 0
 }
