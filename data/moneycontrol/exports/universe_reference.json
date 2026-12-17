@@ -110,6 +110,12 @@
       "source_name": "Blue Dart Express"
     },
     {
+      "company_id": "SF35",
+      "isin": "INE423Y01016",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
+      "source_name": "SBFC Finance"
+    },
+    {
       "company_id": "ABL06",
       "isin": "INE14LE01019",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
@@ -120,12 +126,6 @@
       "isin": "INE050A01025",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
       "source_name": "Bombay Burmah Trading Corporation"
-    },
-    {
-      "company_id": "SF35",
-      "isin": "INE423Y01016",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
-      "source_name": "SBFC Finance"
     },
     {
       "company_id": "BJH",
@@ -152,16 +152,16 @@
       "source_name": "Newgen Software Technologies"
     },
     {
-      "company_id": "PFR",
-      "isin": "INE647O01011",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
-      "source_name": "Aditya Birla Fashion & Retail"
-    },
-    {
       "company_id": "CIS01",
       "isin": "INE0BV301023",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
       "source_name": "C. E. Info Systems (MapmyIndia)"
+    },
+    {
+      "company_id": "PFR",
+      "isin": "INE647O01011",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
+      "source_name": "Aditya Birla Fashion & Retail"
     },
     {
       "company_id": "LVA",
@@ -170,7 +170,7 @@
       "source_name": "Latent View Analytics"
     }
   ],
-  "fetched_at": "2026-12-14T18:38:07.989164+00:00",
+  "fetched_at": "2026-12-17T09:19:37.382027+00:00",
   "identifiers": {
     "A06": {
       "company_name": "Atul Ltd.",
