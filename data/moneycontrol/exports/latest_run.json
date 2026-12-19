@@ -1,12 +1,12 @@
 {
-  "run_id": "9d74159c3866462784a0110bb1382cdf",
+  "run_id": "0bd75fdf2c374c089958875aeb616210",
   "scope": "current_nifty500",
-  "started_at_utc": "2026-12-18T09:12:16.829697+00:00",
+  "started_at_utc": "2026-12-19T08:55:28.364567+00:00",
   "status": "error",
   "feeds": [],
   "errors": [
-    "HTTP 400 from https://api.moneycontrol.com/mcapi/v1/earnings/get-earnings-data?indexId=7&page=5&startDate=2026-04-01&endDate=2027-03-31&sector=&limit=150&sortBy=marketcap&search="
+    "HTTP 400 from https://api.moneycontrol.com/mcapi/v1/earnings/get-earnings-data?indexId=7&page=3&startDate=2026-04-01&endDate=2027-03-31&sector=&limit=150&sortBy=marketcap&search="
   ],
-  "finished_at_utc": "2026-12-18T09:12:57.950565+00:00",
+  "finished_at_utc": "2026-12-19T08:56:08.331273+00:00",
   "stored_metric_observations": 0
 }
