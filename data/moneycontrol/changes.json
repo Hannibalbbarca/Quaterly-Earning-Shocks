@@ -1,10 +1,62 @@
 {
-  "run_id": "0bd75fdf2c374c089958875aeb616210",
-  "run_status": "error",
-  "collected_at_utc": "2026-12-19T08:55:28.364567+00:00",
+  "run_id": "7109d3f156a94d28988754873ef84e49",
+  "run_status": "partial",
+  "collected_at_utc": "2026-12-20T09:01:57.035115+00:00",
   "new_metric_versions": 0,
-  "revised_metric_versions": 0,
-  "unchanged_metric_versions": 0,
-  "records": [],
+  "revised_metric_versions": 1,
+  "unchanged_metric_versions": 932,
+  "records": [
+    {
+      "actual": "15.54",
+      "company_id": "IOC",
+      "company_name": "IOC",
+      "displayed_values_surprise_pct": null,
+      "entity_key": "IOC|N|Consolidated|2026-09-30|eps|reported_comparison",
+      "estimate": null,
+      "estimate_asof": null,
+      "exchange": "N",
+      "financial_basis": "Consolidated",
+      "fiscal_quarter_source": "Q2 FY26-27",
+      "identifier_match_method": "exact_unique_company_name",
+      "industry": "Oil Gas & Consumable Fuels",
+      "isin": "INE242A01010",
+      "membership_reference_collected_at": "2026-12-20T09:01:57.373473+00:00",
+      "metric": "eps",
+      "nse_symbol": "IOC",
+      "observation_kind": "reported_comparison",
+      "period_end": "2026-09-30",
+      "prior_year_actual": null,
+      "quality_flags": [
+        "SOURCE_DISPLAY_PRECISION",
+        "ESTIMATE_ASOF_NOT_SUPPLIED",
+        "EARNINGS_ADJUSTMENT_BASIS_UNVERIFIED",
+        "SOURCE_EVENT_TIME_UNVERIFIED",
+        "MISSING_ESTIMATE"
+      ],
+      "raw_metric_cells": [
+        "EPS",
+        "15.54",
+        "--"
+      ],
+      "source_date_kind": "DISPLAYED_DATE_NOT_VERIFIED_RELEASE_TIMESTAMP",
+      "source_displayed_event_date": "2026-10-30",
+      "source_estimated_yoy_growth_pct": null,
+      "source_expectation_label": "Beats Expectations",
+      "source_expectation_pct": "433.86",
+      "source_label_metric": "NOT_SPECIFIED_DO_NOT_ASSUME_EPS",
+      "source_page": "https://www.moneycontrol.com/markets/earnings/estimates/",
+      "source_table_headers": [
+        "Q2 FY26-27",
+        "Sep 26",
+        "Estimates"
+      ],
+      "source_view": "actual",
+      "timing_status": "POST_RESULT_COMPARISON_NOT_A_PRE_RELEASE_SNAPSHOT",
+      "unit": "INR_per_share",
+      "universe": "NIFTY500_CURRENT_AT_REFERENCE_COLLECTION",
+      "validation_references": [],
+      "change_kind": "revised"
+    }
+  ],
   "note": "New means first observed by this collector. Revisions can include source metadata or classifications as well as changed values. Missing cards do not prove a company has not reported."
 }

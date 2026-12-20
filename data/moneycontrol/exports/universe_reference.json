@@ -68,16 +68,16 @@
       "source_name": "Travel Food Services"
     },
     {
-      "company_id": "DCM02",
-      "isin": "INE499A01024",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
-      "source_name": "DCM Shriram"
-    },
-    {
       "company_id": "NBH",
       "isin": "INE995S01015",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
       "source_name": "Niva Bupa Health Insurance Company"
+    },
+    {
+      "company_id": "DCM02",
+      "isin": "INE499A01024",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
+      "source_name": "DCM Shriram"
     },
     {
       "company_id": "SP",
@@ -152,16 +152,16 @@
       "source_name": "Newgen Software Technologies"
     },
     {
-      "company_id": "CIS01",
-      "isin": "INE0BV301023",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
-      "source_name": "C. E. Info Systems (MapmyIndia)"
-    },
-    {
       "company_id": "PFR",
       "isin": "INE647O01011",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
       "source_name": "Aditya Birla Fashion & Retail"
+    },
+    {
+      "company_id": "CIS01",
+      "isin": "INE0BV301023",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
+      "source_name": "C. E. Info Systems (MapmyIndia)"
     },
     {
       "company_id": "LVA",
@@ -170,7 +170,7 @@
       "source_name": "Latent View Analytics"
     }
   ],
-  "fetched_at": "2026-12-17T09:19:37.382027+00:00",
+  "fetched_at": "2026-12-20T09:01:57.373473+00:00",
   "identifiers": {
     "A06": {
       "company_name": "Atul Ltd.",
