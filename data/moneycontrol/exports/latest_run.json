@@ -1,7 +1,7 @@
 {
-  "run_id": "7109d3f156a94d28988754873ef84e49",
+  "run_id": "c44c1220aba5440e980d7178a5c5ae74",
   "scope": "current_nifty500",
-  "started_at_utc": "2026-12-20T09:01:57.035115+00:00",
+  "started_at_utc": "2026-12-21T10:09:10.217394+00:00",
   "status": "partial",
   "feeds": [
     {
@@ -10,7 +10,7 @@
       "pages": 27,
       "source_cards": 547,
       "metrics_stored": 933,
-      "new_versions": 1,
+      "new_versions": 0,
       "excluded_out_of_scope": 708,
       "quarantined": 0,
       "companies_stored": 311
@@ -75,15 +75,15 @@
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
-      "company_id": "P",
-      "source_name": "Pfizer",
-      "isin": "INE182A01018",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
-    },
-    {
       "company_id": "IL06",
       "source_name": "Indegene",
       "isin": "INE065X01017",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
+    },
+    {
+      "company_id": "P",
+      "source_name": "Pfizer",
+      "isin": "INE182A01018",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
@@ -105,15 +105,15 @@
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
-      "company_id": "DCM02",
-      "source_name": "DCM Shriram",
-      "isin": "INE499A01024",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
-    },
-    {
       "company_id": "SP",
       "source_name": "Supreme Petrochem",
       "isin": "INE663A01033",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
+    },
+    {
+      "company_id": "DCM02",
+      "source_name": "DCM Shriram",
+      "isin": "INE499A01024",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
@@ -183,15 +183,15 @@
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
-      "company_id": "PFR",
-      "source_name": "Aditya Birla Fashion & Retail",
-      "isin": "INE647O01011",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
-    },
-    {
       "company_id": "CIS01",
       "source_name": "C. E. Info Systems (MapmyIndia)",
       "isin": "INE0BV301023",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
+    },
+    {
+      "company_id": "PFR",
+      "source_name": "Aditya Birla Fashion & Retail",
+      "isin": "INE647O01011",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP"
     },
     {
@@ -241,6 +241,6 @@
     "companies_with_nonmissing_estimate": 311,
     "companies_without_data_this_run": 189
   },
-  "finished_at_utc": "2026-12-20T09:09:20.035727+00:00",
+  "finished_at_utc": "2026-12-21T10:16:39.638687+00:00",
   "stored_metric_observations": 933
 }
