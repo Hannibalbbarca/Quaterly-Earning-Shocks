@@ -1,5 +1,5 @@
 {
-  "exported_at_utc": "2026-12-23T09:38:06.763109+00:00",
+  "exported_at_utc": "2026-12-24T10:01:41.072017+00:00",
   "records": [
     {
       "actual": "2754",
@@ -60,9 +60,9 @@
           "tolerance": "1"
         }
       ],
-      "collected_at_utc": "2026-12-21T10:14:18.930253+00:00",
-      "run_id": "c44c1220aba5440e980d7178a5c5ae74",
-      "seen_in_latest_run": false
+      "collected_at_utc": "2026-12-24T09:59:19.553042+00:00",
+      "run_id": "241d0a3cce5c423db16c40cb66b2dfcc",
+      "seen_in_latest_run": true
     }
   ]
 }

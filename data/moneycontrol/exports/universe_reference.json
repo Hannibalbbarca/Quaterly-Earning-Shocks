@@ -74,12 +74,6 @@
       "source_name": "Niva Bupa Health Insurance Company"
     },
     {
-      "company_id": "SP",
-      "isin": "INE663A01033",
-      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
-      "source_name": "Supreme Petrochem"
-    },
-    {
       "company_id": "DCM02",
       "isin": "INE499A01024",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
@@ -90,6 +84,12 @@
       "isin": "INE00E101023",
       "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
       "source_name": "Bikaji Foods International"
+    },
+    {
+      "company_id": "SP",
+      "isin": "INE663A01033",
+      "reason": "NOT_IN_CURRENT_OFFICIAL_MEMBERSHIP",
+      "source_name": "Supreme Petrochem"
     },
     {
       "company_id": "ICI",
@@ -170,7 +170,7 @@
       "source_name": "Latent View Analytics"
     }
   ],
-  "fetched_at": "2026-12-21T10:09:10.630990+00:00",
+  "fetched_at": "2026-12-24T09:54:15.797242+00:00",
   "identifiers": {
     "A06": {
       "company_name": "Atul Ltd.",
@@ -2261,7 +2261,7 @@
     "MIC": {
       "company_name": "Bosch Ltd.",
       "industry": "Automobile and Auto Components",
-      "isin": "INE323A01026",
+      "isin": "INE323A01034",
       "method": "exact_unique_company_name",
       "symbol": "BOSCHLTD"
     },
@@ -4082,7 +4082,7 @@
     },
     {
       "Company Name": "Bosch Ltd.",
-      "ISIN Code": "INE323A01026",
+      "ISIN Code": "INE323A01034",
       "Industry": "Automobile and Auto Components",
       "Series": "EQ",
       "Symbol": "BOSCHLTD"
